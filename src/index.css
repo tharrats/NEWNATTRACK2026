@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: white !important;
+  }
+
+  nav {
+    display: none !important;
+  }
+
+  @page {
+    margin: 1cm;
+    size: A4;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    color-adjust: exact !important;
+  }
+
+  .bg-\[\#e8dfc8\],
+  .bg-\[\#f7f3e9\] {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .border-\[\#4a453e\] {
+    border-color: #4a453e !important;
+  }
+
+  .text-\[\#4a453e\] {
+    color: #4a453e !important;
+  }
+}
